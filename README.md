@@ -2,9 +2,11 @@
 cover: .gitbook/assets/officexfiles.jpg
 coverY: -185.69615663524291
 layout:
+  width: default
   cover:
     visible: true
     size: full
+    mask: none
   title:
     visible: false
   description:
@@ -15,9 +17,23 @@ layout:
     visible: true
   pagination:
     visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
 ---
 
 # README.txt
+
+{% hint style="warning" icon="tombstone" %}
+THIS PROJECT IS ABANDONED. \
+Already got my cybersec job, I don't have much time for this. Sorry!\
+There is still value for essential knowledge tho.&#x20;
+{% endhint %}
 
 > "Every act of creation begins with an act of destruction."\
 > — Pablo Picasso
