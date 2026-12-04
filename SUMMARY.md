@@ -1,8 +1,6 @@
 # Table of contents
 
 * [README.txt](README.md)
-* [For updates, questions, suggestions or just chatting: @malcrvz](https://twitter.com/malcrvz)
-* [Download your own local copy or check my other libre projects: Github/malcrvz](https://github.com/malcrvz)
 
 ## 📕 Cybersecurity Theory
 
