@@ -31,8 +31,7 @@ layout:
 
 {% hint style="warning" icon="tombstone" %}
 THIS PROJECT IS ABANDONED. \
-Already got my cybersec job, I don't have much time for this. Sorry!\
-There is still value for essential knowledge tho.&#x20;
+Already got my cybersec job, I don't have much time to update this. Sorry!
 {% endhint %}
 
 > "Every act of creation begins with an act of destruction."\
